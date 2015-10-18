@@ -8,6 +8,14 @@ Resources and information are always being added to improve this wiki ...and you
 * CSS References
 * CSS Practice & Exercises
 
+## Key Concepts:
+* Block Elements: https://developer.mozilla.org/en-US/docs/Web/HTML/Block-level_elements
+* Inline Elements: https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elemente
+* Elements: http://www.w3schools.com/html/html_elements.asp
+* HTML Attributes: http://www.w3schools.com/html/html_attributes.asp
+* CSS Selectors: http://www.w3schools.com/cssref/css_selectors.asp
+* Types of stylesheets:http://www.w3schools.com/css/css_howto.asp
+
 # Codepens:
 
 * Box Model: http://codepen.io/Protosac/pen/VvrQwL
