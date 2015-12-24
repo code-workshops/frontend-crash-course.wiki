@@ -1,2 +1,4 @@
-* JS 1
-* JS 2
+# Javascript Basics
+
+* [[Introduction|js-basics]]
+* Resources
