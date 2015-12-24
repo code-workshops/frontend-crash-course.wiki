@@ -1,4 +1,4 @@
 # Javascript Basics
 
-* [[Introduction|js-basics]]
+* [[Introduction|javascript-basics]]
 * Resources
