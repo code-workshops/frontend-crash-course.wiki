@@ -1,11 +1,13 @@
 Duration: 45 minutes
 
 Lessons:
-* Functions
+* Functions and methods
 * Variables
-* Methods
 * Data types
+* Loops
 
 Practice
-* Login form: 
-* 
+* Login form: http://codepen.io/Protosac/pen/admMYG
+* Day and Night: http://codepen.io/Protosac/pen/RrjmyY
+* Music Boxes: See repo
+* Photo Gallery: http://codepen.io/Protosac/pen/dYZOYY
