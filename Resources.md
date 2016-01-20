@@ -26,6 +26,7 @@ Reference
 * Javascript Info: http://javascript.info/
 
 ### Beyond
-Command Line Interface (CLI, sometimes called the terminal)
-SS64: http://ss64.com/
-CLI Crash Course: http://cli.learncodethehardway.org/book/
+* Codecademy Projects: https://www.codecademy.com/en/tracks/projects
+* Command Line Interface (CLI, sometimes called the terminal)
+* SS64: http://ss64.com/
+* CLI Crash Course: http://cli.learncodethehardway.org/book/
