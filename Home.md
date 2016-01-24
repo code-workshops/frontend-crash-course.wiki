@@ -8,18 +8,15 @@ Resources and information are always being added to improve this wiki ...and you
 * CSS References
 * CSS Practice & Exercises
 
+## Your references for the course:
+* HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
+* CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
+* Javascript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
 ## Key Concepts:
 * Block Elements: https://developer.mozilla.org/en-US/docs/Web/HTML/Block-level_elements
-* Inline Elements: https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elemente
+* Inline Elements: https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements
 * Elements: http://www.w3schools.com/html/html_elements.asp
 * HTML Attributes: http://www.w3schools.com/html/html_attributes.asp
 * CSS Selectors: http://www.w3schools.com/cssref/css_selectors.asp
 * Types of stylesheets:http://www.w3schools.com/css/css_howto.asp
-
-# Codepens:
-
-* Box Model: http://codepen.io/Protosac/pen/VvrQwL
-* CSS Practice: http://codepen.io/Protosac/pen/bVYjKP
-* Form Exercise: http://codepen.io/Protosac/pen/epedrr
-* Basic Form Demo: http://codepen.io/Protosac/pen/WQXgOG
-* Cookie Recipe: http://codepen.io/Protosac/pen/LpORdv
