@@ -10,5 +10,3 @@ Exercises and Examples
 * Box Model: http://codepen.io/Protosac/pen/VvrQwL
 * Grid Layout: http://codepen.io/Protosac/pen/bVYjKP
 
-Capstone Design Element
-* ?
