@@ -1,3 +1,5 @@
+sublimetext.com
+
 # The Browser
 
 This information is slanted towards the Chrome browser, however Firefox and Chrome have almost identical tools with only a few meaningful differences between them. If the shortcuts don't work for you, simply look in your browser menu. The commands and information are all there!
