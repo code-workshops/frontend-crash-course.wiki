@@ -9,6 +9,7 @@ This piece of software reads documents received from the internet. It displays t
 Open your browser console:
 - Shift + Ctrl + i (chrome)
 - Shift + Ctrl + j (firefox)
+- Safari: Advanced > Preferences > "Show develop menu in menu bar"
 - Tools > Developer Tools
 - Right-click the page and select "Inspect Element"
 
