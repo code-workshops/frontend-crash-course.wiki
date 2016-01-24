@@ -15,6 +15,7 @@ Interact:
 
 ### CSS
 * Cascade order: http://www.w3schools.com/css/css_howto.asp
+* Layout and positioning: http://learnlayout.com/toc.html
 * FLEX: https://developer.mozilla.org/en-US/docs/Web/CSS/flex
 * Float: https://developer.mozilla.org/en-US/docs/Web/CSS/float
 
