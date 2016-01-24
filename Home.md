@@ -19,4 +19,5 @@ Resources and information are always being added to improve this wiki ...and you
 * Elements: http://www.w3schools.com/html/html_elements.asp
 * HTML Attributes: http://www.w3schools.com/html/html_attributes.asp
 * CSS Selectors: http://www.w3schools.com/cssref/css_selectors.asp
+* CSS Positioning: http://learnlayout.com/position.html
 * Types of stylesheets:http://www.w3schools.com/css/css_howto.asp
