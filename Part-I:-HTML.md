@@ -2,7 +2,7 @@ _Duration: 1hr_
 
 * The DOM
 * Elements
-* Hierarchy
+* Inheritance
 * Attributes
 
 Exercises and Examples:
